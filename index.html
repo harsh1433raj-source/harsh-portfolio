@@ -124,8 +124,13 @@ section { padding: 80px 56px; }
   display: flex;
   align-items: stretch;
 }
-.about-right img.about-profile-img {
+/* .about-right img.about-profile-img {
   width: 400px; height: 400px; object-fit: cover; border-radius: 90%; display: block ; position: relative; top:350px;
+} */
+ .about-right img.about-profile-img {
+  width: min(400px, 90%);
+  height: auto;
+  aspect-ratio: 1/1;
 }
 .about-img-upload-hint {
   width: 100%; display: flex; flex-direction: column;
@@ -459,6 +464,92 @@ footer { background:#f5f0d8; border-top:1px solid #1a1a1a; text-align:center; pa
     display:block;
   
 }
+/* my css */
+/* le{
+    text-align:center;
+    margin-top:0px;
+    margin-bottom:20px;
+    font-size:50px;
+}.mini-project-tit */
+
+@media(max-width:600px){
+    .mini-project-title{
+        font-size:32px;
+    }
+}
+
+.mini-projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.mini-project-card{
+    border:1px solid #222;
+    background:#faf5e4;
+    overflow:hidden;
+}
+
+/* .mini-project-card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+} */
+ .mini-project-card img{
+    height:250px;
+}
+
+@media(max-width:600px){
+    .mini-project-card img{
+        height:200px;
+    }
+}
+
+.mini-project-card h3{
+    text-align:center;
+    margin:20px 0;
+}
+
+.mini-btns{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.live-btn{
+    background:black;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+}
+
+.github-btn{
+    border:1px solid black;
+    color:black;
+    padding:10px 20px;
+    text-decoration:none;
+}
+
+.btn{
+    text-decoration:none;
+    border:1px solid #000;
+    padding:10px 18px;
+    color:#000;
+    background:#fff;
+    font-weight:600;
+    display:inline-block;
+}
+.skill-col{
+   min-height:220px;
+}
+.profile-img{
+    width: 500px;
+    height: 700px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #111;
+}
 
 </style>
 </head>
@@ -483,19 +574,17 @@ footer { background:#f5f0d8; border-top:1px solid #1a1a1a; text-align:center; pa
   <div class="home-tagline-quotes" id="h-tagline-q">"Curious learner, aspiring engineer, and passionate builder. Currently pursuing B.Tech at PW Institute of Innovation, Lucknow, with a strong interest in software development, problem-solving, and digital product creation. My technical foundation includes HTML, CSS, JavaScript, Python, DSA, OOP, DBMS, MongoDB, Git, and Responsive Web Development. Beyond coding, I enjoy exploring how technology, design, and human experiences come together to create meaningful products. I am constantly learning, experimenting, and pushing myself to build solutions that are both functional and impactful.
 "</div>
   <hr class="home-divider">
-  <p class="home-bio" id="h-bio">A curious and ambitious Computer Science Engineering student who sees technology as a way to create meaningful experiences and solve real-world problems. For me, learning is not limited to classrooms—it's about exploring, experimenting, and constantly challenging myself to grow.
+  <p class="home-bio" id="h-bio">Builder, Developer & Aspiring Entrepreneur.
 
-What excites me most about the Apple Developer Academy is the opportunity to learn beyond traditional software development. I am deeply interested in app development, game development, user experience design, creativity, innovation, and the process of building products that positively impact people's lives.
-
-I am eager to explore the Apple ecosystem, understand how great digital experiences are crafted, and learn from a community of passionate creators and innovators. More than anything, I want to be in an environment that encourages curiosity, collaboration, and continuous growth.
-
-I don't claim to know everything, but I bring genuine enthusiasm, persistence, and a strong desire to learn. My goal is not only to become a better developer but also to develop the mindset, creativity, and problem-solving skills needed to build products that people truly love to use.
-</p>
+Passionate about technology, startups, and solving real-world problems. ET Gen AI Hackathon Finalist • Selected for PW School of Startups • Turning ideas into products through code, creativity, and continuous learning.</p>
   <hr class="home-divider">
   <div class="home-cv-text"><span class="drop">G</span>et my CV and resume</div>
   <div class="home-btns">
     <a href="#contact" class="btn-black">Let's chat</a>
-    <a href="#" id="cv-link" class="btn-outline-black" onclick="downloadCV(event)">Get CV</a>
+    <!-- <a href="Harsh_Raj_Resume.pdf" id="cv-link" class="btn-outline-black" onclick="downloadCV(event)">Get CV</a> -->
+     <a href="Harsh_Raj_Resume.pdf" class="btn-outline-black" target="_blank">
+    Get CV
+</a>
 
     <a href="https://www.linkedin.com/in/kumar-harsh-b58294386"
      class="btn-outline-black"
@@ -515,19 +604,17 @@ I don't claim to know everything, but I bring genuine enthusiasm, persistence, a
 <section id="about">
   <div class="about-left">
     <h2 class="section-heading"><span class="drop">A</span>bout !</h2>
-    <div style="text-align:center; max-width:680px; margin:0 auto;">
+    <div style="text-align:center; max-width:710px; margin:0 auto;">
       <div class="sub-heading">Personal information</div>
-      <p class="about-bio-text" id="about-bio">"I am a first-year B.Tech student with a strong passion for technology, problem-solving, and continuous learning. My technical foundation includes HTML, CSS, JavaScript, Python, Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), Database Management Systems (DBMS), MongoDB, Git, Responsive Web Design, and Mathematics. I enjoy exploring new technologies, building projects, and constantly challenging myself to learn beyond the classroom.
+      <p class="about-bio-text" id="about-bio">I am a first-year B.Tech student passionate about technology, innovation, entrepreneurship, and solving real-world problems. My technical foundation includes HTML, CSS, JavaScript, Python, Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), DBMS, SQL, NoSQL, MongoDB, Git, and Responsive Web Design. I enjoy building projects, exploring emerging technologies, and continuously expanding my skills beyond the classroom.
 
-One of the most exciting milestones in my journey was becoming a finalist in the Economic Times ET Gen AI Hackathon, where over 60,000 participants competed and only around 1,500 were selected for the final stage. This experience strengthened my interest in innovation, collaboration, and using technology to solve meaningful problems.
+A significant milestone in my journey was becoming a finalist in the Economic Times ET Gen AI Hackathon, where over 60,000 participants competed and only around 1,500 advanced to the final stage. This experience strengthened my interest in artificial intelligence, innovation, teamwork, and technology-driven problem-solving.
 
-Beyond technology, I have a deep interest in business and entrepreneurship. Coming from a furniture business family, I have been actively involved in daily operations and customer management. My responsibilities include communicating with buyers, understanding their inventory requirements, tracking product demand, and coordinating deliveries. This experience has helped me develop practical skills in communication, problem-solving, customer relations, and business operations.
+Beyond technology, I have a strong interest in business and startups. Coming from a business-oriented family, I have gained practical experience in customer relations, operations, inventory planning, demand analysis, and business management. I also launched my own startup initiative and was selected for the PW School of Startup, where I had the opportunity to refine my entrepreneurial thinking, understand startup ecosystems, and learn how innovative ideas can be transformed into scalable ventures.
 
-I believe technology and business together have the power to create meaningful impact. As I continue my academic journey, I am also exploring entrepreneurial opportunities and learning how innovative ideas can be transformed into sustainable ventures. My goal is to combine technical knowledge, creativity, and business thinking to build products and solutions that genuinely improve people's lives.
-
-I am driven by curiosity, motivated by challenges, and excited about opportunities that help me learn, create, and grow. Whether through technology, entrepreneurship, or collaborative innovation, I am always eager to explore new possibilities and push myself beyond my comfort zone.
-"</p>
+I believe the most impactful solutions are created at the intersection of technology and business. My goal is to combine technical expertise, creativity, and entrepreneurial thinking to build products that solve meaningful problems and create lasting value. I am driven by curiosity, continuous learning, and a commitment to turning ambitious ideas into reality.</p>
     </div>
+    
     <hr style="border:none; border-top:1px solid #1a1a1a; margin:36px 0;">
     <div class="skills-cols" id="skills-container">
       <div class="skill-col">
@@ -542,16 +629,75 @@ I am driven by curiosity, motivated by challenges, and excited about opportuniti
         <h4>JavaScript</h4>
         <p>Proficient in HTML and CSS for responsive, polished UIs. Currently mastering JavaScript for dynamic functionality, making websites truly interactive and preparing for full-stack development.</p>
       </div>
+      <div class="skill-col">
+        <h4>Java</h4>
+        <p>Proficient in Java with a solid understanding of Object-Oriented Programming,
+        Data Structures, and problem-solving. Passionate about creating user-focused
+        applications, learning modern development practices, and building innovative
+        digital experiences that solve real-world challenges.</p>
+      </div>
+      <div class="skill-col">
+        <h4>DSA</h4>
+        <p> Building a strong foundation in Data Structures and Algorithms through Java.
+        Skilled in arrays, sorting concepts, and binary search, with a growing focus on
+        problem-solving, computational thinking, and writing efficient, scalable solutions.</p>
+      </div>
+      <div class="skill-col">
+        <h4>C language</h4>
+        <p>Built a solid foundation in C programming through hands-on practice with
+        control structures, functions, arrays, and basic memory concepts.
+        Continuously improving coding skills and problem-solving abilities by
+        working on programming exercises and challenges.</p>
+      </div>
+
+      <div class="skill-col">
+        <h4>DBMS</h4>
+        <p>Knowledge of relational database concepts, normalization, ER models,
+        and SQL operations. Experienced in writing basic to intermediate queries
+        for data retrieval and management while understanding efficient database
+        design and data organization principles.</p>
+      </div>
+      <div class="skill-col">
+        <h4>SQL, NoSQL, and MongoDB</h4>
+        <p>Enthusiastic and detail-oriented developer with working knowledge of SQL, NoSQL, and MongoDB. Skilled in database querying, CRUD operations, and basic data modeling, with an understanding of relational and non-relational database systems. Experienced in managing data efficiently and applying database concepts in practical projects. Committed to continuously learning modern database technologies and best practices for scalable application development.</p>
+      </div>
+
+      <div class="skill-col">
+        <h4>Python</h4>
+        <p>Skilled in Python fundamentals including variables, functions, loops,
+        data structures, and object-oriented programming concepts. Continuously
+        improving problem-solving abilities through coding practice and project-based learning.</p>
+      </div>
+
+      <div class="skill-col">
+        <h4>Maths </h4>
+        <p> Possess strong analytical and quantitative skills developed through
+        mathematics. Experienced in applying logical reasoning, pattern recognition,
+        and critical thinking to solve complex problems and build efficient
+        technology-driven solutions.</p>
+      </div>
+
+      <div class="skill-col">
+        <h4>Vive Coding</h4>
+        <p>Passionate about solving coding challenges and strengthening problem-solving
+        abilities through regular practice. Focused on developing analytical thinking,
+        debugging skills, and efficient solutions while exploring Data Structures,
+        Algorithms, and software development concepts.</p>
+      </div>
     </div>
   </div>
   <!-- RIGHT SIDE — profile image -->
-  <div class="about-right" id="about-img-wrap">
+  <!-- <div class="about-right" id="about-img-wrap">
     <div class="about-img-upload-hint" id="about-no-img-hint">
       <div class="hint-icon">&#128247;</div>
       <p>Apni profile photo yahan dikhegi</p>
-      <span class="hint-arrow">Admin &rarr; About &rarr; img url</span>
+      <span class="hint-arrow">Admin &rarr; About &rarr; </span>
     </div>
-  </div>
+  </div> -->
+
+  <div class="about-right" id="about-img-wrap">
+    <img src="harsh.jpeg" alt="Harsh Raj" class="profile-img">
+</div>
 </section>
 
 <!-- ACHIEVEMENTS -->
@@ -591,8 +737,9 @@ I am driven by curiosity, motivated by challenges, and excited about opportuniti
       <div class="ach-card-icon">&#127891;</div>
       <div class="ach-card-body">
         <div class="ach-card-type">College Event</div>
-        <div class="ach-card-title">PW IOI Coding Hackathon — Participant</div>
+        <div class="ach-card-title">PW IOI Coding Hackathon — Participant And IN Top in Innovation carnival 2025</div>
         <div class="ach-card-detail">Participated in the college-level hackathon organized by PW Institute of Innovation, Lucknow. Built a responsive web project under a 12-hour deadline.</div>
+        <div class="ach-card-detail">Participated in the college Innovation Carnival I was in Top 10 </div>
         <div class="ach-card-year">2024</div>
       </div>
     </div>
@@ -604,6 +751,21 @@ I am driven by curiosity, motivated by challenges, and excited about opportuniti
         <div class="ach-card-detail">Earned 3-star badge on HackerRank in Problem Solving by consistently passing intermediate-level algorithm challenges.</div>
         <div class="ach-card-year">2024</div>
       </div>
+
+
+    </div>
+    <div class="ach-card">
+    <div class="ach-card-icon">&#11088;</div>
+    <div class="ach-card-body">
+      <div class="ach-card-type">The Economices Times Hackathon</div>
+      <div class="ach-card-title">🏆 Economic Times Hackathon Finalist (Top 1,500 / 65,000+)</div>
+      <div class="ach-card-detail">Selected among the top 1,500 participants from over 65,000 nationwide applicants.
+      Collaborated in a team-based innovation challenge.
+      Competed alongside participants from IITs, NITs, and leading organizations.</div>
+      <div class="ach-card-year">2026</div>
+
+
+      
     </div>
   </div>
 </section>
@@ -612,26 +774,26 @@ I am driven by curiosity, motivated by challenges, and excited about opportuniti
 <section id="certificates">
   <h2 class="section-heading" style="text-align:center;"><span class="drop">C</span>ertificates !</h2>
   <div class="certs-grid" id="certs-container">
-    <div class="cert-card" onclick="openCert({title:'Web Development Fundamentals',issuer:'Physics Wallah — IOI',year:'2024',icon:'🏆',img:''})">
+    <div class="cert-card" onclick="openCert({title:' Ai Hackathon ',issuer:'The Economics Times',year:'2026',icon:'🏆',img:'economicstime.jpg'})">
       <div class="cert-icon">&#127942;</div>
-      <h4>Web Development Fundamentals</h4>
-      <div class="cert-issuer">Physics Wallah — IOI</div>
+      <h4>The Economics Times</h4>
+      <div class="cert-issuer">ET Gen Ai Hackathon Finalist 2026</div>
       <div class="cert-year">2024</div>
-      <span class="cert-no-img-hint">No image uploaded yet</span>
+      <span class="economicstime.jpg"></span>
     </div>
-    <div class="cert-card" onclick="openCert({title:'Data Structures &amp; Algorithms',issuer:'Self Study',year:'2024',icon:'📜',img:''})">
+    <div class="cert-card" onclick="openCert({title:'Learn Programming with;  JavaScript',issuer:'IBM',year:'2026',icon:'📜',img:'imb_certificate.png'})">
       <div class="cert-icon">&#128220;</div>
-      <h4>Data Structures &amp; Algorithms</h4>
-      <div class="cert-issuer">Self Study</div>
-      <div class="cert-year">2024</div>
-      <span class="cert-no-img-hint">No image uploaded yet</span>
+      <h4>Learn Programming &amp; with JavaScript</h4>
+      <div class="cert-issuer">OpenClassroom IBM</div>
+      <div class="cert-year">2026</div>
+      <span class="cert-no-img-hint"></span>
     </div>
     <div class="cert-card" onclick="openCert({title:'Responsive Design Mastery',issuer:'Online Course',year:'2025',icon:'💻',img:''})">
       <div class="cert-icon">&#128187;</div>
       <h4>Responsive Design Mastery</h4>
       <div class="cert-issuer">Online Course</div>
       <div class="cert-year">2025</div>
-      <span class="cert-no-img-hint">No image uploaded yet</span>
+      <span class="cert-no-img-hint"></span>
     </div>
   </div>
 </section>
@@ -664,6 +826,11 @@ I am driven by curiosity, motivated by challenges, and excited about opportuniti
        target="_blank">
        GitHub
     </a>
+
+<a href="elitecasestudy.pdf" target="_blank" class="btn">
+    Case Study
+  </a>
+
 </div>
       </div>
     </div>
@@ -674,13 +841,132 @@ I am driven by curiosity, motivated by challenges, and excited about opportuniti
 </div>
       <div class="proj-text">
         <div class="proj-title"><span class="drop" style="color:#b8860b;">F</span>ood Deliver web Clone</div>
-        <p class="proj-desc">A robust e-commerce UI replica of Flipkart built with HTML and CSS. Showcases multi-level navigation, category carousels with CSS Grid, product card hover effects, and component-based UI architecture — production-ready front-end template.</p>
+        <p class="proj-desc">A modern and responsive Food Delivery Website built using HTML, CSS, and JavaScript. Features interactive food menus, category-based navigation, order tracking, cart functionality, authentication pages, and an engaging user interface designed for a seamless food ordering experience.</p>
         <div class="proj-btns">
-          <a href="#" class="filled">Live Demo</a>3
-          <a href="#">GitHub</a>
+          <a href="https://harsh1433raj-source.github.io/food-ordering-website/"
+   target="_blank"
+   class="filled">
+   Live Demo
+</a>
+          <!-- <a href="#" class="filled">Live Demo</a>3 -->
+          <!-- <a href="#">GitHub</a> -->
+           <a href="https://github.com/harsh1433raj-source/food-ordering-website"
+   target="_blank">
+   GitHub
+</a>
+
+<a href="Fudo_Case_Study.pdf" target="_blank" class="btn">
+    Case Study
+  </a>
         </div>
       </div>
     </div>
+  </div>
+</section>
+  <section>
+
+
+<div class="mini-projects-grid">
+
+    <div class="mini-project-card">
+        <img src="githubexplorer.png">
+
+        <h3>GitHub Explorer</h3>
+
+        <div class="mini-btns">
+            <a href="https://harsh1433raj-source.github.io/Git-Explorer/" target="_blank" class="live-btn">
+                Live Demo
+            </a>
+
+            <a href="https://github.com/harsh1433raj-source/Git-Explorer" target="_blank" class="github-btn">
+                GitHub
+            </a>
+
+            <a href="GitHub_Explorer_Premium_Report.pdf" target="_blank" class="btn">
+    Case Study
+  </a>
+        </div>
+    </div>
+
+    <div class="mini-project-card">
+        <img src="tictactoe.png">
+
+        <h3>Tic Tac Toe</h3>
+
+        <div class="mini-btns">
+            <a href="https://harsh1433raj-source.github.io/TIC-TAC-TOE/" target="_blank" class="live-btn">
+                Live Demo
+            </a>
+
+            <a href="https://github.com/harsh1433raj-source/TIC-TAC-TOE" target="_blank" class="github-btn">
+                GitHub
+            </a>
+            <a href="pdfs/furniture-case-study.pdf" target="_blank" class="btn">
+    Case Study
+  </a>
+        </div>
+    </div>
+
+    <div class="mini-project-card">
+        <img src="rps.png">
+
+        <h3>Rock Paper Scissor</h3>
+
+        <div class="mini-btns">
+            <a href="https://harsh1433raj-source.github.io/rock-paper-scissor/" target="_blank" class="live-btn">
+                Live Demo
+            </a>
+
+            <a href="https://github.com/harsh1433raj-source/rock-paper-scissor" target="_blank" class="github-btn">
+                GitHub
+            </a>
+            <a href="pdfs/furniture-case-study.pdf" target="_blank" class="btn">
+    Case Study
+  </a>
+        </div>
+    </div>
+
+
+
+    <div class="mini-project-card">
+        <img src="jugad.png">
+
+        <h3>Jugad Dashboard</h3>
+
+        <div class="mini-btns">
+            <a href="https://harsh1433raj-source.github.io/jugad-dashboard/" target="_blank" class="live-btn">
+                Live Demo
+            </a>
+
+            <a href="https://github.com/harsh1433raj-source/jugad-dashboard" target="_blank" class="github-btn">
+                GitHub
+            </a>
+            <a href="Jugad_Dashboard_Professional_Report.pdf" target="_blank" class="btn">
+    Case Study
+  </a>
+        </div>
+    </div>
+
+
+    <div class="mini-project-card">
+        <img src="kuickoo.png">
+
+        <h3>Kuickoo Startup project</h3>
+
+        <div class="mini-btns">
+            <a href="https://harsh1433raj-source.github.io/kuickoo/" target="_blank" class="live-btn">
+                Live Demo
+            </a>
+
+            <a href="https://github.com/harsh1433raj-source/kuickoo" target="_blank" class="github-btn">
+                GitHub
+            </a>
+            <a href="kuickoo harshpdf 2_1_11zon.pdf" target="_blank" class="btn">
+    Case Study
+  </a>
+        </div>
+    </div>
+
   </div>
 </section>
 
